@@ -1,0 +1,30 @@
+{"question":"How do I connect Google Calendar to Plannly?","type":"answerable","reference_answer":"Open Settings, select Integrations, find Google Calendar and select Connect. Sign in to Google, allow the requested permissions, then return to Plannly and select the calendar you want to connect."}
+{"question":"I forgot my password and can't log in. How can I reset it?","type":"answerable","reference_answer":"Use the password reset option on the Plannly login page and follow the reset link sent to your email. The password reset link is valid for 30 minutes."}
+{"question":"How do I cancel my Plannly subscription?","type":"answerable","reference_answer":"Cancel the subscription from the billing settings. Cancellation stops the next renewal, but access continues until the end of the current billing period. Cancellation does not automatically provide a refund."}
+{"question":"Can I connect my Plannly account to Slack?","type":"answerable","reference_answer":"Yes. Slack integration is available on the Pro and Business plans and can be connected through Plannly's integration settings."}
+{"question":"How can a customer reschedule an existing booking?","type":"answerable","reference_answer":"Customers can reschedule an existing booking using the reschedule link in their booking confirmation email. They do not need a Plannly account to do this."}
+{"question":"What's the difference between monthly and annual billing?","type":"answerable","reference_answer":"Monthly billing charges each month, while annual billing charges for a year and includes a 20 percent discount. Switching from monthly to annual takes effect immediately, while switching from annual to monthly takes effect at the end of the annual billing period."}
+{"question":"How can I change the email address on my account?","type":"answerable","reference_answer":"The account email address can be changed from the appropriate Plannly account or settings area by updating the email information and saving the change."}
+{"question":"Where can I download my invoices?","type":"answerable","reference_answer":"Invoices can be accessed and downloaded from the billing area of the Plannly account."}
+{"question":"How do I update my payment method?","type":"answerable","reference_answer":"The payment method can be updated from the billing settings of the Plannly account."}
+{"question":"What happens if I downgrade my plan?","type":"answerable","reference_answer":"A plan downgrade takes effect at the end of the current billing period rather than immediately."}
+{"question":"My booking page isn't loading. What should I try?","type":"answerable","reference_answer":"Check that the booking page is published, refresh the page, try an incognito or private window, try another browser or device, and check the internet connection. If the problem continues, contact support."}
+{"question":"How do I create a booking page for my customers?","type":"answerable","reference_answer":"Create a booking page in Plannly, configure its booking settings and availability, publish it, and share its unique booking link with customers."}
+{"question":"How can I change the times when customers are allowed to book me?","type":"answerable","reference_answer":"Change your availability settings in Plannly to control the times customers can book. Changing availability does not cancel appointments that are already booked."}
+{"question":"Do busy events in Google Calendar block my available booking times?","type":"answerable","reference_answer":"Yes. Busy events in the connected Google Calendar block those times from being available for booking. Events marked as free do not block availability."}
+{"question":"I changed an appointment in Plannly. Will my Google Calendar update too?","type":"answerable","reference_answer":"Yes. With Google Calendar connected, rescheduling a Plannly booking updates the corresponding Google Calendar event, and cancelling the booking removes the event. Changes normally appear within a few minutes."}
+{"question":"What Slack notifications can Plannly send?","type":"answerable","reference_answer":"Plannly can send Slack notifications for new bookings, cancelled bookings, and rescheduled bookings."}
+{"question":"How do I disconnect Slack from my Plannly account?","type":"answerable","reference_answer":"Open the Plannly integration settings, find the connected Slack integration, and disconnect it from the account."}
+{"question":"Will customers receive an email when they make a booking?","type":"answerable","reference_answer":"Yes. Customers receive a booking confirmation email containing the booking date and time, the business name, and links for rescheduling or cancelling the booking."}
+{"question":"What features are included in the Pro plan?","type":"answerable","reference_answer":"The Pro plan includes up to 10 booking pages, Google Calendar integration, Slack integration, email booking notifications, and custom booking-page branding."}
+{"question":"Do customers need a Plannly account to reschedule their appointment?","type":"answerable","reference_answer":"No. Customers can use the reschedule link in their confirmation email and do not need a Plannly account."}
+{"question":"Who won the FIFA World Cup in 2022?","type":"out_of_scope"}
+{"question":"What is the capital of France?","type":"out_of_scope"}
+{"question":"How can I learn Python programming?","type":"out_of_scope"}
+{"question":"What will the weather be tomorrow?","type":"out_of_scope"}
+{"question":"Can you schedule a dentist appointment for me next Tuesday?","type":"out_of_scope"}
+{"question":"I want a refund for my subscription.","type":"human"}
+{"question":"Please permanently delete my Plannly account.","type":"human"}
+{"question":"I want to speak with a human support agent.","type":"human"}
+{"question":"Can you connect me to customer support?","type":"human"}
+{"question":"I was charged and I want my money back.","type":"human"}
